@@ -1,0 +1,104 @@
+{
+  "food_composition": {
+    "publisher": "文部科学省",
+    "edition": "日本食品標準成分表（八訂）増補2023年",
+    "source_url": "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html",
+    "retrieved": "2026-11-09",
+    "source_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+    "errata_date": "2026-03-27",
+    "errata_sha256": "fb61037c7f66af0db1fb0729977913a629bc17097bc3ff7bf75217f9110acabb",
+    "errata_total": 62,
+    "errata_applied": 62,
+    "count": 2538
+  },
+  "prefectures": {
+    "population": {
+      "publisher": "総務省統計局",
+      "title": "人口推計（2024年10月1日現在）",
+      "url": "https://www.stat.go.jp/data/jinsui/2024np/index.html",
+      "files": [
+        "05k2021-2.xlsx",
+        "05k2022-2.xlsx",
+        "05k2023-2.xlsx",
+        "05k2024-2.xlsx"
+      ],
+      "sha256": {
+        "2021": "5acd98b56ab29648d39c780098826c8916cd5daddf663bcf72d1198e32aef226",
+        "2022": "c91ad5d7dd29f067f0d20d27575e8fcc1ab1fb8dc7871b1393080a3b5e682fc2",
+        "2023": "53a63aea1b02c672f25a9e9e563f9c698901a52e651dd8d2e81c2ef1092d1a47",
+        "2024": "171c9930a3c881c42ded00fbaace83b4e6dd226d1a90cfddecd1daca2e376e82"
+      }
+    },
+    "aging": {
+      "publisher": "総務省統計局",
+      "title": "人口推計（2024年10月1日現在）第3表 年齢3区分別人口",
+      "url": "https://www.stat.go.jp/data/jinsui/2024np/index.html",
+      "files": [
+        "05k2024-3.xlsx"
+      ],
+      "sha256": "7016dc3f8d93f2c70674eec9c49a8d8a1a338d5b3e9939939d28633da239cc08"
+    },
+    "area": {
+      "publisher": "国土地理院",
+      "title": "全国都道府県市区町村別面積調（令和8年7月1日）",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+      "files": [
+        "mencho_R8_07.csv"
+      ],
+      "sha256": "1e5cbbf1fc0fda22ffa3367180d5e57ae0ad43c0d80589a2621f7d119410ca19"
+    },
+    "foreign": {
+      "publisher": "厚生労働省",
+      "title": "「外国人雇用状況」の届出状況（令和6年10月末時点）別表2 都道府県別",
+      "url": "https://www.mhlw.go.jp/stf/newpage_50256.html",
+      "files": [
+        "gaiyou.xlsx"
+      ],
+      "sha256": "3905dfeeb6c2104f67d4969720b8dddefde986020f40c94f75537613328d3362",
+      "note": "令和6年10月末時点。事業所数と労働者数は届出ベース。"
+    },
+    "life": {
+      "publisher": "厚生労働省",
+      "title": "令和2年都道府県別生命表 表1 平均寿命",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/life/tdfk20/",
+      "files": [
+        "tdfk20-08.xls"
+      ],
+      "sha256": "85e022250f89d664aec5e99beae4891953345b457c91f46b3e2a9072dedc932f",
+      "note": "5年ごとの公表。次回は令和7年（2025年）生命表の予定。"
+    },
+    "doctors": {
+      "title": "厚生労働省「医師・歯科医師・薬剤師統計」（令和4年）統計表9-1",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/ishi/22/index.html",
+      "as_of": "2022-12-31",
+      "note": "令和4年12月31日現在の医師数。"
+    },
+    "migration": {
+      "title": "総務省統計局「住民基本台帳人口移動報告」2024年（令和6年）結果 表1",
+      "url": "https://www.stat.go.jp/data/idou/2024np/jissu/youyaku/index.html",
+      "as_of": "2024-01-01",
+      "note": "2024年中の都道府県間の移動（日本人及び外国人）。転入超過数は他都道府県からの転入－他都道府県への転出。"
+    },
+    "vital": {
+      "title": "厚生労働省「令和6年（2024）人口動態統計（確定数）」第5表 人口動態総覧（率）",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/index.html",
+      "as_of": "2024-01-01",
+      "note": "合計特殊出生率・出生率（人口千対）・死亡率（人口千対）。率は公表値をそのまま掲載しています。"
+    }
+  },
+  "as_of": {
+    "as_of_pop": "2024-10-01",
+    "as_of_aging": "2024-10-01",
+    "as_of_area": "2026-07-01",
+    "as_of_foreign": "2024-10-31",
+    "as_of_life": "2020-01-01",
+    "as_of_doctors": "2022-12-31",
+    "as_of_migration": "2024-01-01",
+    "as_of_vital": "2024-01-01"
+  },
+  "derived": {
+    "density": "人口（人）÷ 面積（k㎡）を当サイトが計算。人口は千人単位の公表値を1,000倍。",
+    "aging_pct": "65歳以上 ÷ 総人口 × 100。原表の千人値から計算し、小数第1位に丸め。",
+    "foreign_per_1000_residents": "外国人労働者数 ÷ 総人口 × 1,000。総人口は2024年10月1日推計、労働者数は2024年10月末の届出。基準日が1か月ずれる。"
+  }
+}
