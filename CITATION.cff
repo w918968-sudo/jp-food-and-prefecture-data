@@ -1,0 +1,28 @@
+﻿cff-version: 1.2.0
+message: "If you use this dataset, cite the upstream government source and this repository."
+title: "Japan Food Composition Tables (8th ed., 2023) and 47-prefecture demographic indicators"
+type: dataset
+authors:
+  - family-names: "dataset maintainer"
+    name: "jp-food-and-prefecture-data"
+version: "v2026.11"
+date-released: "2026-11-25"
+license: CC-BY-4.0
+repository-code: "https://github.com/w918968-sudo/jp-food-and-prefecture-data"
+keywords:
+  - food composition
+  - nutrition
+  - Japan
+  - open data
+  - prefecture statistics
+references:
+  - type: generic
+    title: "日本食品標準成分表（八訂）増補2023年"
+    authors:
+      - name: "文部科学省"
+    url: "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html"
+  - type: generic
+    title: "人口推計（2024年10月1日現在）"
+    authors:
+      - name: "総務省統計局"
+    url: "https://www.stat.go.jp/data/jinsui/2024np/index.html"
